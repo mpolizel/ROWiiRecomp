@@ -5,8 +5,8 @@
 **Rayman Origins** (Wii) recompiled to run natively on PC: Windows, and Linux (untested so far).
 
 Nothing of the game comes with it. It is built on your PC from your own copy of the game
-(SOJE41), with the [Wii recomp engine](https://github.com/mpolizel/WiiRecompEngine) in this
-repository: the game's program is turned into Rust and compiled, and plays on your graphics card
+(SOJE41), with the Wii recomp engine in this
+repository (see ENGINE.md): the game's program is turned into Rust and compiled, and plays on your graphics card
 with Vulkan, at any resolution and aspect ratio, with the fps unlocked.
 
 ## State
