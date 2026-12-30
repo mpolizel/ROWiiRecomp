@@ -101,7 +101,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           NOTES: |
-            A test version of **Rayman Origins** (Wii) for PC. Goes from the title screen through the file menu and the opening movie into the first level. Expect bugs.
+            **Rayman Origins** (Wii) for PC. This is still a **release candidate (RC)**: you may run into bugs. Please report any problem in [Issues](https://github.com/mpolizel/ROWiiRecomp/issues), with what happened, where in the game, your graphics card and the log (how to find it is in the README).
 
             Nothing of the game comes with it: it is built on your PC from your own copy (SOJE41), about 15 minutes the first time. How to play it is in the README.
 
