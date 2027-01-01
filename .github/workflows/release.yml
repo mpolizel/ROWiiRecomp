@@ -103,6 +103,16 @@ jobs:
           NOTES: |
             **Rayman Origins** (Wii) for PC. This is still a **release candidate (RC)**: you may run into bugs. Please report any problem in [Issues](https://github.com/mpolizel/ROWiiRecomp/issues), with what happened, where in the game, your graphics card and the log (how to find it is in the README).
 
+            New in this version:
+
+            - Up to four can play, each with a gamepad or a Wii Remote of their own (Controls, in the settings).
+            - A gamepad can be a Classic Controller (Controls, in the settings).
+            - The settings (F2) show only what this game has, and all of it works: the game's language.
+            - The sounds the game plays from the Wii Remote's speaker are heard.
+            - Clocks and counters no longer lose digits for a moment on screens faster than 60 Hz.
+            - Your save is backed up before the game writes over it (see the README).
+            - The Wii recomps' own icon.
+
             Nothing of the game comes with it: it is built on your PC from your own copy (SOJE41), about 15 minutes the first time. How to play it is in the README.
 
             - Windows 10 or newer, 64-bit, with a graphics card that has Vulkan 1.3.

@@ -7,6 +7,13 @@ use sb4_hw::GuestOs;
 
 sb4_host::os_hooks!(save_context: orig_fn_800968c0, init_context: orig_fn_80096ac0);
 sb4_host::pad_hooks!(probe: orig_fn_80051da0, get_info_async: orig_fn_80052120, control_motor: orig_fn_80052340);
+sb4_host::speaker_hooks!(
+    control: orig_fn_80052ba0,
+    is_enabled: orig_fn_80052b50,
+    can_send: orig_fn_80054370,
+    send: orig_fn_80054400,
+    encode: orig_fn_80065e0c,
+);
 
 // Galaxy 2's layout (game/app/src/remote.rs), at Rayman's addresses.
 // Its controller manager reads a remote only once it has been told of one, through the connect
@@ -34,8 +41,7 @@ static PADS: PadLibrary = PadLibrary {
     motor_enabled: Some(0x806a_a998),
     remote_idle: Some(0x806a_adc4),
     nunchuk: true,
-    // The remote's speaker: not yet (its encoder's state was not found).
-    speaker: None,
+    speaker: Some(sb4_host::pad::Speaker { volume: 0x806a_a997 }),
     wheel: false,
 };
 
